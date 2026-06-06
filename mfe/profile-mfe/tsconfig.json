@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "target": "ES6",
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [{ "name": "next" }],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"],
+      "@platform/types": ["../../packages/types/src/index.ts"],
+      "@platform/shared": ["../../packages/shared/src/index.ts"],
+      "@platform/ui": ["../../packages/ui/src/index.ts"],
+      "@platform/auth": ["../../packages/auth/src/index.ts"],
+      "@platform/event-bus": ["../../packages/event-bus/src/index.ts"],
+      "@platform/contexts": ["../../packages/contexts/src/index.ts"],
+      "@platform/api-client": ["../../packages/api-client/src/index.ts"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

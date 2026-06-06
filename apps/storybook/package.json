@@ -1,0 +1,10 @@
+{
+  "name": "@platform/storybook",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'storybook stub dev'",
+    "build": "echo 'storybook stub build'"
+  },
+  "dependencies": {}
+}

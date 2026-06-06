@@ -1,0 +1,36 @@
+{
+  "name": "@platform/catalog-mfe",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "15.3.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@platform/types": "workspace:*",
+    "@platform/shared": "workspace:*",
+    "@platform/ui": "workspace:*",
+    "@platform/event-bus": "workspace:*",
+    "@platform/contexts": "workspace:*",
+    "@platform/api-client": "workspace:*",
+    "@tanstack/react-query": "^5.0.0",
+    "lucide-react": "^0.400.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "5.7.3",
+    "tailwindcss": "^3.4.19",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.2"
+  }
+}
